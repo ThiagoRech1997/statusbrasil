@@ -28,7 +28,7 @@
     "analyze": "ANALYZE=true pnpm build"
   },
   "dependencies": {
-    "@asteasolutions/zod-to-openapi": "^8.5.0",
+    "@asteasolutions/zod-to-openapi": "^9.1.0",
     "@base-ui/react": "^1.9.0",
     "@scalar/api-reference-react": "^0.9.98",
     "@sentry/nextjs": "^10.78.0",
